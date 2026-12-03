@@ -261,60 +261,60 @@ export default function BorrowerDashboard() {
             </button>
           </form>
 
-          <aside className="rounded-2xl bg-slate-50 p-5 sm:p-6">
-            <p className="text-sm font-semibold uppercase tracking-wide text-slate-500">
+          <aside className="rounded-2xl bg-slate-950 p-5 sm:p-6">
+            <p className="text-sm font-semibold uppercase tracking-wide text-slate-300">
               Your estimated results
             </p>
 
             {result?.quote ? (
               <div className="mt-5 space-y-5" aria-live="polite">
                 <div>
-                  <p className="text-sm text-slate-500">Estimated interest rate</p>
-                  <p className="mt-1 text-4xl font-bold tracking-tight text-slate-950">
+                  <p className="text-sm text-slate-300">Estimated interest rate</p>
+                  <p className="mt-1 text-4xl font-bold tracking-tight text-white">
                     {result.quote.estimatedRate.toFixed(3)}%
                   </p>
-                  <p className="mt-1 text-xs text-slate-500">30-year fixed · indicative estimate</p>
+                  <p className="mt-1 text-xs text-slate-300">30-year fixed · indicative estimate</p>
                 </div>
 
-                <div className="rounded-xl border border-emerald-100 bg-white p-4">
-                  <p className="text-sm text-slate-500">
+                <div className="rounded-xl border border-slate-700 bg-slate-900 p-4">
+                  <p className="text-sm text-slate-300">
                     Estimated monthly principal & interest
                   </p>
-                  <p className="mt-1 text-3xl font-bold text-emerald-800">
+                  <p className="mt-1 text-3xl font-bold text-emerald-300">
                     {preciseMoney.format(
                       result.quote.estimatedMonthlyPrincipalAndInterest,
                     )}
                   </p>
-                  <p className="mt-1 text-xs text-slate-500">
+                  <p className="mt-1 text-xs text-slate-300">
                     Principal and interest only
                   </p>
                 </div>
 
                 <div>
-                  <p className="text-sm text-slate-500">Estimated loan amount</p>
-                  <p className="mt-1 text-xl font-semibold text-slate-900">
+                  <p className="text-sm text-slate-300">Estimated loan amount</p>
+                  <p className="mt-1 text-xl font-semibold text-white">
                     {money.format(result.quote.loanAmount)}
                   </p>
                 </div>
 
-                <p className="border-t border-slate-200 pt-4 text-xs leading-5 text-slate-500">
+                <p className="border-t border-slate-700 pt-4 text-xs leading-5 text-slate-300">
                   {result.disclaimer}
                 </p>
               </div>
             ) : (
-              <div className="mt-5 rounded-xl border border-dashed border-slate-300 bg-white p-5">
-                <div className="text-3xl text-emerald-700">⌂</div>
-                <p className="mt-3 font-semibold text-slate-800">
+              <div className="mt-5 rounded-xl border border-dashed border-slate-700 bg-slate-900 p-5">
+                <div className="text-3xl text-emerald-300">⌂</div>
+                <p className="mt-3 font-semibold text-white">
                   Your estimate starts here.
                 </p>
-                <p className="mt-2 text-sm leading-6 text-slate-500">
+                <p className="mt-2 text-sm leading-6 text-slate-300">
                   Enter a few details to see an indicative rate and estimated
                   monthly principal-and-interest payment.
                 </p>
               </div>
             )}
 
-            <p className="mt-5 text-xs leading-5 text-slate-500">
+            <p className="mt-5 text-xs leading-5 text-slate-300">
               Estimates are subject to eligibility, property, loan, and
               underwriting review. No credit decision is made by this
               calculator.
