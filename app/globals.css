@@ -119,3 +119,92 @@ th {
 .text-muted {
   color: var(--gx-text-muted);
 }
+
+/* ---------------------------------------------------------
+   GX ADMIN — DARK INSTITUTIONAL PANEL THEME
+   Scoped exclusively to the Admin page.
+--------------------------------------------------------- */
+
+.gx-admin-page {
+  color: #e5e7eb;
+  color-scheme: dark;
+}
+
+.gx-admin-page header p,
+.gx-admin-page .text-gray-500,
+.gx-admin-page .text-gray-600 {
+  color: #a7b2c3 !important;
+}
+
+.gx-admin-page section.rounded-xl {
+  background: linear-gradient(145deg, #172235, #101a2b) !important;
+  border: 1px solid rgba(148, 163, 184, 0.22) !important;
+  color: #e5e7eb !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22) !important;
+}
+
+.gx-admin-page .bg-white,
+.gx-admin-page .bg-gray-50,
+.gx-admin-page .bg-gray-100 {
+  background-color: #1b293d !important;
+  color: #e5e7eb !important;
+}
+
+.gx-admin-page input,
+.gx-admin-page select,
+.gx-admin-page textarea {
+  background-color: #0d1728 !important;
+  color: #f1f5f9 !important;
+  border-color: #40516a !important;
+}
+
+.gx-admin-page input::placeholder,
+.gx-admin-page textarea::placeholder {
+  color: #8795aa !important;
+}
+
+.gx-admin-page label,
+.gx-admin-page dt,
+.gx-admin-page dd,
+.gx-admin-page h2,
+.gx-admin-page h3,
+.gx-admin-page p,
+.gx-admin-page span {
+  color: inherit;
+}
+
+.gx-admin-page .text-gray-500,
+.gx-admin-page .text-gray-600 {
+  color: #a7b2c3 !important;
+}
+
+.gx-admin-page .bg-red-50 {
+  background-color: rgba(127, 29, 29, 0.28) !important;
+  color: #fecaca !important;
+}
+
+.gx-admin-page .text-red-800 {
+  color: #fecaca !important;
+}
+
+.gx-admin-page .bg-green-50 {
+  background-color: rgba(20, 83, 45, 0.3) !important;
+  color: #bbf7d0 !important;
+}
+
+.gx-admin-page .text-green-800 {
+  color: #bbf7d0 !important;
+}
+
+.gx-admin-page .border-gray-200,
+.gx-admin-page .border-gray-300 {
+  border-color: #40516a !important;
+}
+
+.gx-admin-page button:focus-visible,
+.gx-admin-page input:focus-visible,
+.gx-admin-page select:focus-visible,
+.gx-admin-page textarea:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}

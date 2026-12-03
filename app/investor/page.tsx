@@ -1,20 +1,9 @@
-"use client";
+﻿import { requireRole } from "@/lib/server-auth";
+import InvestorPageClient from "./InvestorPageClient";
 
-import InvestorDashboard from "./components/InvestorDashboard";
+const INVESTOR_ROLES = ["INVESTOR"] as const;
 
-export default function InvestorPage() {
-  return (
-    <div className="p-6 space-y-6">
-      {/* Header */}
-      <div className="space-y-2">
-        <h1 className="text-3xl font-bold">Investor Dashboard</h1>
-        <p className="text-gray-600">
-          Portfolio performance, yield charts, and risk exposure.
-        </p>
-      </div>
-
-      {/* Main Investor Module */}
-      <InvestorDashboard />
-    </div>
-  );
+export default async function InvestorPage() {
+  await requireRole(INVESTOR_ROLES, "/investor");
+  return <InvestorPageClient />;
 }
