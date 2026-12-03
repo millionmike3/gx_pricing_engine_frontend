@@ -12,6 +12,8 @@ export const PRICING_ROLES = [
   "LOAN_OFFICER",
   "UNDERWRITER",
   "INVESTOR",
+  "PROCESSOR",
+  "SERVICING",
   "ADMIN",
   "OWNER",
 ] as const;
@@ -19,8 +21,6 @@ export const PRICING_ROLES = [
 export const APP_ROLES = [
   ...PRICING_ROLES,
   "BORROWER",
-  "PROCESSOR",
-  "SERVICING",
 ] as const;
 
 export const PROCESSOR_ROLES = ["PROCESSOR"] as const;
